@@ -48,6 +48,12 @@
 <p>Install Bloub (macOS 27.2, Xcode and your own Claude API key):</p>
 <pre><code>brew install --HEAD nubidubi09/bloub/bloub</code></pre>
 
+<h2>Open source</h2>
+<ul>
+  <li>🛠️ <b><a href="https://github.com/nicklockwood/SwiftFormat">SwiftFormat</a></b> (9k★): 3 fixes merged, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3025">#3025</a>, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3026">#3026</a> and <a href="https://github.com/nicklockwood/SwiftFormat/pull/3028">#3028</a>. Two of the bugs I found by running it on Apple's own Swift packages.</li>
+</ul>
+<p><sub>In review: <a href="https://github.com/realm/SwiftLint/pull/7032">SwiftLint</a> · <a href="https://github.com/rxhanson/Rectangle/pull/2016">Rectangle</a> · <a href="https://github.com/tuist/XcodeProj/pull/1213">XcodeProj</a> · <a href="https://github.com/leits/MeetingBar/pull/1087">MeetingBar</a> · <a href="https://github.com/linearmouse/linearmouse/pull/1579">LinearMouse</a> · <a href="https://github.com/XcodesOrg/xcodes/pull/508">xcodes</a></sub></p>
+
 <h2>Writing</h2>
 <ul>
   <li>✍️ <a href="https://medium.com/@ben.rebernik/building-an-autonomous-ai-and-why-ai-chatbots-arent-the-ai-of-today-anymore-ad4c1ea91890">Building an Autonomous AI and why AI chatbots aren’t the AI of Today anymore</a> (26 Oct 2026)</li>

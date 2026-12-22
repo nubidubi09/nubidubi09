@@ -16,20 +16,11 @@
   <img src="https://img.shields.io/badge/Swift-e3f2fd?style=flat-square&amp;logo=swift&amp;logoColor=337ea9" alt="Swift">
   <img src="https://img.shields.io/badge/SwiftUI-e3f2fd?style=flat-square&amp;logo=swift&amp;logoColor=337ea9" alt="SwiftUI">
   <img src="https://img.shields.io/badge/macOS-e3f2fd?style=flat-square&amp;logo=apple&amp;logoColor=337ea9" alt="macOS">
-  <img src="https://img.shields.io/badge/Xcode-e3f2fd?style=flat-square&amp;logo=xcode&amp;logoColor=337ea9" alt="Xcode">
   <img src="https://img.shields.io/badge/Python-e3f2fd?style=flat-square&amp;logo=python&amp;logoColor=337ea9" alt="Python">
-  <img src="https://img.shields.io/badge/NumPy-e3f2fd?style=flat-square&amp;logo=numpy&amp;logoColor=337ea9" alt="NumPy">
   <img src="https://img.shields.io/badge/TypeScript-e3f2fd?style=flat-square&amp;logo=typescript&amp;logoColor=337ea9" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-e3f2fd?style=flat-square&amp;logo=react&amp;logoColor=337ea9" alt="React">
-  <img src="https://img.shields.io/badge/Vite-e3f2fd?style=flat-square&amp;logo=vite&amp;logoColor=337ea9" alt="Vite">
-  <img src="https://img.shields.io/badge/Remotion-e3f2fd?style=flat-square" alt="Remotion">
-  <img src="https://img.shields.io/badge/Claude%20API-e3f2fd?style=flat-square&amp;logo=anthropic&amp;logoColor=337ea9" alt="Claude API">
-  <img src="https://img.shields.io/badge/MCP-e3f2fd?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=337ea9" alt="MCP">
-  <img src="https://img.shields.io/badge/Claude%20Code-e3f2fd?style=flat-square&amp;logo=claude&amp;logoColor=337ea9" alt="Claude Code">
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-e3f2fd?style=flat-square&amp;logo=githubcopilot&amp;logoColor=337ea9" alt="GitHub Copilot">
-  <img src="https://img.shields.io/badge/Homebrew-e3f2fd?style=flat-square&amp;logo=homebrew&amp;logoColor=337ea9" alt="Homebrew">
 </p>
-<p><sub>What my projects are built with. AI coding tools write the code; I decide, design and test.</sub></p>
+<p><sub>I build with AI coding tools; I decide, design and test everything.</sub></p>
 
 <p align="center"><a href="https://nubidubi09.github.io/Bloub/"><img src="https://raw.githubusercontent.com/nubidubi09/Bloub/main/docs/images/demo.webp" width="100%" alt="Bloub in 45 seconds"></a></p>
 
@@ -50,9 +41,8 @@
 
 <h2>Open source</h2>
 <ul>
-  <li>🛠️ <b><a href="https://github.com/nicklockwood/SwiftFormat">SwiftFormat</a></b> (9k★): 3 fixes merged, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3025">#3025</a>, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3026">#3026</a> and <a href="https://github.com/nicklockwood/SwiftFormat/pull/3028">#3028</a>. Two of the bugs I found by running it on Apple's own Swift packages.</li>
+  <li>🛠️ <b><a href="https://github.com/nicklockwood/SwiftFormat">SwiftFormat</a></b> (9k★): 5 fixes merged, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3025">#3025</a>, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3026">#3026</a>, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3028">#3028</a>, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3029">#3029</a> and <a href="https://github.com/nicklockwood/SwiftFormat/pull/3030">#3030</a>. Two of the bugs I found by running it on Apple's own Swift packages.</li>
 </ul>
-<p><sub>In review: <a href="https://github.com/realm/SwiftLint/pull/7032">SwiftLint</a> · <a href="https://github.com/rxhanson/Rectangle/pull/2016">Rectangle</a> · <a href="https://github.com/tuist/XcodeProj/pull/1213">XcodeProj</a> · <a href="https://github.com/leits/MeetingBar/pull/1087">MeetingBar</a> · <a href="https://github.com/linearmouse/linearmouse/pull/1579">LinearMouse</a> · <a href="https://github.com/XcodesOrg/xcodes/pull/508">xcodes</a></sub></p>
 
 <h2>Writing</h2>
 <ul>

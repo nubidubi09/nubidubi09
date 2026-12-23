@@ -42,6 +42,7 @@
 <h2>Open source</h2>
 <ul>
   <li>🛠️ <b><a href="https://github.com/nicklockwood/SwiftFormat">SwiftFormat</a></b> (9k★): 6 fixes merged, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3025">#3025</a>, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3026">#3026</a>, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3028">#3028</a>, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3029">#3029</a>, <a href="https://github.com/nicklockwood/SwiftFormat/pull/3030">#3030</a> and <a href="https://github.com/nicklockwood/SwiftFormat/pull/3031">#3031</a>. Two of the bugs I found by running it on Apple's own Swift packages.</li>
+  <li>🖱️ <b><a href="https://github.com/linearmouse/linearmouse">LinearMouse</a></b> (7k★): 1 fix merged, <a href="https://github.com/linearmouse/linearmouse/pull/1579">#1579</a>. Recorded shortcuts now keep the right key names on non-US keyboards.</li>
 </ul>
 
 <h2>Writing</h2>

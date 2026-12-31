@@ -1,59 +1,32 @@
-<img src="assets/banner.svg" width="100%" alt="Ben Rebernik. I build AI that does the work. Berlin. Founder of Voronda AI. Innovator at TKS.">
+<div><a href="https://benrebernik.com"><picture><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/hero-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-phone.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/hero-light-phone.svg"><img src="assets/hero-light.svg" width="100%" align="top" alt="Ben Rebernik. I design and build AI assistants and software in Berlin. Innovator at The Knowledge Society. The Alps are next, in 2027. Opens benrebernik.com."></picture></a><a href="https://github.com/nubidubi09/Bloub"><picture><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/bloub-dark.svg"><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/bloub-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/bloub-dark-phone.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/bloub-light-phone.svg"><img src="assets/bloub-light.svg" width="50%" align="top" alt="Bloub: a Mac assistant that lives in the notch. It starts work before you ask."></picture></a><a href="https://voronda.org"><picture><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/voronda-dark.svg"><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/voronda-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/voronda-dark-phone.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/voronda-light-phone.svg"><img src="assets/voronda-light.svg" width="50%" align="top" alt="Voronda: private AI software for schools. It runs on hardware the school controls."></picture></a><a href="https://github.com/leonardoperugia09-cyber/nsac26"><picture><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/halo-dark.svg"><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/halo-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/halo-dark-phone.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/halo-light-phone.svg"><img src="assets/halo-light.svg" width="50%" align="top" alt="HALO: an astronaut health dashboard for NASA Space Apps 2026. I did the design."></picture></a><a href="https://github.com/search?q=author%3Anubidubi09+is%3Apr+is%3Amerged+-user%3Anubidubi09&amp;type=pullrequests"><picture><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/open-source-dark.svg"><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/open-source-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/open-source-dark-phone.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/open-source-light-phone.svg"><img src="assets/open-source-light.svg" width="50%" align="top" alt="Open source: fixes merged in SwiftFormat, SwiftTerm, Sourcery, XcodeGen and LinearMouse. Opens the list of merged pull requests."></picture></a><a href="https://www.linkedin.com/in/ben-rebernik/"><picture><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/linkedin-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/linkedin-dark-phone.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/linkedin-light-phone.svg"><img src="assets/linkedin-light.svg" width="25%" align="top" alt="LinkedIn"></picture></a><a href="https://nubidubi.substack.com/"><picture><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/substack-dark.svg"><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/substack-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/substack-dark-phone.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/substack-light-phone.svg"><img src="assets/substack-light.svg" width="25%" align="top" alt="Weekly letter on Substack"></picture></a><a href="mailto:info@voronda.org"><picture><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/email-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/email-dark-phone.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/email-light-phone.svg"><img src="assets/email-light.svg" width="25%" align="top" alt="Email"></picture></a><a href="https://benrebernik.com"><picture><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/portfolio-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/portfolio-dark-phone.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/portfolio-light-phone.svg"><img src="assets/portfolio-light.svg" width="25%" align="top" alt="See all the work on my portfolio"></picture></a></div>
 
-<p align="center">
-  <a href="https://voronda.org"><img src="https://img.shields.io/badge/voronda.org-337ea9?style=for-the-badge" alt="voronda.org"></a>
-  <a href="https://nubidubi09.github.io/Bloub/"><img src="https://img.shields.io/badge/Bloub%20website-337ea9?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="Bloub website"></a>
-  <a href="https://medium.com/@ben.rebernik"><img src="https://img.shields.io/badge/Medium-337ea9?style=for-the-badge&amp;logo=medium&amp;logoColor=white" alt="Medium"></a>
-  <a href="https://www.linkedin.com/in/ben-rebernik-b56538431/"><img src="https://img.shields.io/badge/LinkedIn-337ea9?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:info@voronda.org"><img src="https://img.shields.io/badge/Email-337ea9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-</p>
+<br>
 
-<h3>Hi, I'm Ben 👋</h3>
-<p>📍 <b>Berlin</b> &nbsp;|&nbsp; 🏔️ <b>Founder, <a href="https://voronda.org">Voronda AI</a></b> &nbsp;|&nbsp; 🚀 <b>Innovator at <a href="https://www.tks.world">TKS</a></b></p>
-<p>I made <b><a href="https://github.com/nubidubi09/Bloub">Bloub</a></b>, a Mac assistant that starts work before you ask, and waits for your OK before it sends a message.</p>
+I'm a co-founder of [Voronda](https://voronda.org) and an innovator at [TKS](https://www.tks.world). I build with AI coding tools; I decide, design and test everything.
 
-<p>
-  <img src="https://img.shields.io/badge/Swift-e3f2fd?style=flat-square&amp;logo=swift&amp;logoColor=337ea9" alt="Swift">
-  <img src="https://img.shields.io/badge/SwiftUI-e3f2fd?style=flat-square&amp;logo=swift&amp;logoColor=337ea9" alt="SwiftUI">
-  <img src="https://img.shields.io/badge/macOS-e3f2fd?style=flat-square&amp;logo=apple&amp;logoColor=337ea9" alt="macOS">
-  <img src="https://img.shields.io/badge/Python-e3f2fd?style=flat-square&amp;logo=python&amp;logoColor=337ea9" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-e3f2fd?style=flat-square&amp;logo=typescript&amp;logoColor=337ea9" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-e3f2fd?style=flat-square&amp;logo=react&amp;logoColor=337ea9" alt="React">
-</p>
-<p><sub>I build with AI coding tools; I decide, design and test everything.</sub></p>
+### Merged in other people's projects
 
-<p align="center"><a href="https://nubidubi09.github.io/Bloub/"><img src="https://raw.githubusercontent.com/nubidubi09/Bloub/main/docs/images/demo.webp" width="100%" alt="Bloub in 45 seconds"></a></p>
+- **[SwiftFormat](https://github.com/swiftformat/SwiftFormat)** (9k★), 8 fixes: [#3025](https://github.com/swiftformat/SwiftFormat/pull/3025), [#3026](https://github.com/swiftformat/SwiftFormat/pull/3026), [#3028](https://github.com/swiftformat/SwiftFormat/pull/3028), [#3029](https://github.com/swiftformat/SwiftFormat/pull/3029), [#3030](https://github.com/swiftformat/SwiftFormat/pull/3030), [#3031](https://github.com/swiftformat/SwiftFormat/pull/3031), [#3060](https://github.com/swiftformat/SwiftFormat/pull/3060), [#3061](https://github.com/swiftformat/SwiftFormat/pull/3061). I found two of the bugs by running it on Apple's own Swift packages.
+- **[SwiftTerm](https://github.com/migueldeicaza/SwiftTerm)** (1.8k★), 2 fixes: [#941](https://github.com/migueldeicaza/SwiftTerm/pull/941), [#942](https://github.com/migueldeicaza/SwiftTerm/pull/942). Wrapped wide characters and narrowing the window.
+- **[XcodeGen](https://github.com/yonaskolb/XcodeGen)** (9k★), 1 fix: [#1701](https://github.com/yonaskolb/XcodeGen/pull/1701). Synced folders now respect `buildPhase: none`.
+- **[Sourcery](https://github.com/krzysztofzablocki/Sourcery)** (8k★), 1 fix: [#1470](https://github.com/krzysztofzablocki/Sourcery/pull/1470). Mocks for protocols with static variables.
+- **[LinearMouse](https://github.com/linearmouse/linearmouse)** (7k★), 1 fix: [#1579](https://github.com/linearmouse/linearmouse/pull/1579). Shortcuts keep the right key names on non-US keyboards.
 
-<h2>Start here</h2>
-<p align="center">
-  <a href="https://github.com/nubidubi09/Bloub"><img src="assets/card-bloub.svg" width="32%" alt="Bloub, a little cloud in the Mac notch"></a>
-  <a href="https://voronda.org"><img src="assets/card-voronda.svg" width="32%" alt="Voronda AI, a server only you use"></a>
-  <a href="https://github.com/leonardoperugia09-cyber/nsac26"><img src="assets/card-halo.svg" width="32%" alt="HALO, Mars with a ring"></a>
-</p>
-<ul>
-  <li>☁️ <b><a href="https://github.com/nubidubi09/Bloub">Bloub</a></b>: the open-source assistant in the notch. <a href="https://nubidubi09.github.io/Bloub/">Video</a> · <a href="https://github.com/nubidubi09/Bloub">Code</a> · <a href="https://github.com/nubidubi09/homebrew-bloub">Homebrew tap</a></li>
-  <li>🖥️ <b><a href="https://voronda.org">Voronda AI</a></b>: custom AI software on a server only you use. <a href="https://voronda.org/contact">Free demo</a></li>
-  <li>🪐 <b><a href="https://github.com/leonardoperugia09-cyber/nsac26">HALO</a></b>: an offline AI crew medical officer for astronauts, NASA Space Apps 2026. Team of five; I did the design.</li>
-</ul>
+### Try Bloub
 
-<p>Install Bloub (macOS 27.2, Xcode and your own Claude API key):</p>
-<pre><code>brew install --HEAD nubidubi09/bloub/bloub</code></pre>
+Needs macOS 27.2, Xcode and your own Claude API key. There is a [45-second video](https://nubidubi09.github.io/Bloub/) if you'd rather look first.
 
-<h2>Open source</h2>
-<ul>
-  <li>🛠️ <b><a href="https://github.com/swiftformat/SwiftFormat">SwiftFormat</a></b> (9k★): 8 fixes merged, <a href="https://github.com/swiftformat/SwiftFormat/pull/3025">#3025</a>, <a href="https://github.com/swiftformat/SwiftFormat/pull/3026">#3026</a>, <a href="https://github.com/swiftformat/SwiftFormat/pull/3028">#3028</a>, <a href="https://github.com/swiftformat/SwiftFormat/pull/3029">#3029</a>, <a href="https://github.com/swiftformat/SwiftFormat/pull/3030">#3030</a>, <a href="https://github.com/swiftformat/SwiftFormat/pull/3031">#3031</a>, <a href="https://github.com/swiftformat/SwiftFormat/pull/3060">#3060</a> and <a href="https://github.com/swiftformat/SwiftFormat/pull/3061">#3061</a>. Two of the bugs I found by running it on Apple's own Swift packages.</li>
-  <li>🖱️ <b><a href="https://github.com/linearmouse/linearmouse">LinearMouse</a></b> (7k★): 1 fix merged, <a href="https://github.com/linearmouse/linearmouse/pull/1579">#1579</a>. Recorded shortcuts now keep the right key names on non-US keyboards.</li>
-</ul>
+```sh
+brew install --HEAD nubidubi09/bloub/bloub
+```
 
-<h2>Writing</h2>
-<ul>
-  <li>✍️ <a href="https://medium.com/@ben.rebernik/building-an-autonomous-ai-and-why-ai-chatbots-arent-the-ai-of-today-anymore-ad4c1ea91890">Building an Autonomous AI and why AI chatbots aren’t the AI of Today anymore</a> (26 Oct 2026)</li>
-</ul>
+### Writing
 
-<h2>Fun facts</h2>
-<ul>
-  <li>My first TKS build could black out the screen while I typed.</li>
-  <li>On its first day working alone, Bloub wrote to me in German.</li>
-  <li>Its first real job cost 26 cents.</li>
-  <li>Off the screen: mountains. In 2027 I want winter peaks and ice climbing.</li>
-</ul>
+- [Building an Autonomous AI and why AI chatbots aren’t the AI of Today anymore](https://medium.com/@ben.rebernik/building-an-autonomous-ai-and-why-ai-chatbots-arent-the-ai-of-today-anymore-ad4c1ea91890), Medium, 26 Oct 2026
+- [A letter most weeks](https://nubidubi.substack.com/), Substack
+
+### Fun facts
+
+- My first TKS build could black out the screen while I typed.
+- On its first day working alone, Bloub wrote to me in German.
+- Its first real job cost 26 cents.

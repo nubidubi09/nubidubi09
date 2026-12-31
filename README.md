@@ -27,6 +27,6 @@ brew install --HEAD nubidubi09/bloub/bloub
 
 ### Fun facts
 
-- My first TKS build could black out the screen while I typed.
-- On its first day working alone, Bloub wrote to me in German.
-- Its first real job cost 26 cents.
+- I do mountaineering.
+- I used Claude at 4,600 m above sea level.
+- I really like schnitzel.
